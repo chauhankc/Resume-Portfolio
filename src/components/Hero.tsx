@@ -4,7 +4,7 @@ import { personalInfo } from '../data';
 import { fadeIn } from '../utils/motion';
 import { Github, Linkedin, Mail, Phone, Download } from 'lucide-react';
 import profileImage from '../assets/profile.jpg';
-import resumePdf from '../assets/Kanchan Chauhan.pdf';
+import resumePdf from '../assets/resume-file.pdf';
 
 export const Hero = () => {
     return (
@@ -65,6 +65,7 @@ export const Hero = () => {
                             <a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" className="p-3 bg-white/5 rounded-full text-white/70 hover:text-white hover:bg-white/10 transition-all">
                                 <Linkedin size={20} />
                             </a>
+
                             <a href={personalInfo.github} target="_blank" rel="noopener noreferrer" className="p-3 bg-white/5 rounded-full text-white/70 hover:text-white hover:bg-white/10 transition-all">
                                 <Github size={20} />
                             </a>
