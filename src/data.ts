@@ -5,7 +5,7 @@ export const personalInfo = {
     title: "B.Tech in Information Technology | Java Developer",
     email: "kanchan.chauhan137@gmail.com",
     phone: "+91 9519519712",
-    github: "https://github.com/kanchanch",
+    github: "https://github.com/chauhankc",
     linkedin: "https://www.linkedin.com/in/kcchauhan/",
     about: "Interested in securing an entry-level position at a prestigious organization, where I can leverage my skills, continuously learn, and excel in adapting to new technologies."
 };
@@ -22,13 +22,13 @@ export const projects = [
         title: "NetFlix Clone",
         description: "A Netflix clone offering seamless video streaming using React, Firebase, and Redux. Implemented authentication and dynamic content loading.",
         tech: ["React", "Firebase", "Redux"],
-        link: "https://github.com/kanchanch"
+        link: "https://github.com/chauhankc"
     },
     {
         title: "REST API Project",
         description: "Built using Spring Boot for seamless communication between client and server. Integrates MySQL for database management.",
         tech: ["Spring Boot", "MySQL", "Postman", "Java"],
-        link: "https://github.com/kanchanch"
+        link: "https://github.com/chauhankc"
     },
     {
         title: "HealthCare Plus",
